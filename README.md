@@ -17,6 +17,10 @@ The current project is a self-contained browser app. It runs in Microsoft Edge o
 
 ## Run on Windows
 
+First method:
+1. Download and open the .HTML file
+
+Second method:
 1. Clone or download this repository.
 2. Open PowerShell in the project folder.
 3. Start a local web server:

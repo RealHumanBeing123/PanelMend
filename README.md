@@ -61,19 +61,19 @@ Text editing shortcuts apply while focus is in the Original text or Translated t
 
 A table showing my personal ratings of the 5 different vibecoded projects using this exact same premise on a scale of 1 to 5. 1 being the worst and 5 as the best. 
 
-|               | [Bubble Translator (Lovable)](https://bubble-ink-translator.lovable.app)   | [InkShift (Bolt)](https://github.com/RealHumanBeing123/InkShift/) | [ReLetter (Base44)](https://reletter.base44.app)         |  Manga TransLation (QwenCode) | [PanelMend (Codex)](https://github.com/RealHumanBeing123/PanelMend/) |
-| :------------:|:-------------------:| :-------:|:----------------:|:------------------:|:------------------:|
-| UI looks      | 4                   |    5     |        5         | 1                  | 5                  |
-| OCR detection | 5                   |    5     |        4         | 1                  | 5                  |
-| Text extraction | 5                 |    5     |        3         | 1                  | 5                  |
-| Translation   | 3                   |    4     |        2         | 5                  | 3                  |
-| Text editing  | 4                   |    5     |        4         | 1                  | 4                  |
-| Cleaning      | 5                   |    5     |        2         | 1                  | 5                  |
-| File formats  | 5                   |    5     |         5        | 5                  | 5                  |
-| Ease of use   | 5                   |    3     |         5        | 1                  | 4                  |
-| Misc Features | 3                   |    3     |         5        | 1                  | 2                  |
-| Set up        | 4                   |    3     |         5        | 1                  | 5                  |
-|Total          | 43/50               |   43/50  |       40/50      |     18/50          |  43/50             |
+|               | [Bubble Translator (Lovable)](https://bubble-ink-translator.lovable.app)   | [InkShift (Bolt)](https://github.com/RealHumanBeing123/InkShift/) | [ReLetter (Base44)](https://reletter.base44.app)         |  Manga TransLation (QwenCode) | [PanelMend (Codex)](https://github.com/RealHumanBeing123/PanelMend/) | [PanelPolyglot (Claude)](https://github.com/RealHumanBeing123/PanelPolyglot) |
+| :------------:|:-------------------:| :-------:|:----------------:|:------------------:|:------------------:|:------------------:|
+| UI looks      | 4                   |    5     |        5         | 1                  | 5                  | 4                  |
+| OCR detection | 5                   |    5     |        4         | 1                  | 5                  | 5                  |
+| Text extraction | 5                 |    5     |        3         | 1                  | 5                  | 5                  |
+| Translation   | 3                   |    4     |        2         | 1                  | 3                  | 3                  |
+| Text editing  | 5                   |    5     |        4         | 1                  | 4                  | 5                  |
+| Cleaning      | 4                   |    4     |        3         | 1                  | 5                  | 5                  |
+| File formats  | 5                   |    5     |         5        | 5                  | 5                  | 5                  |
+| Ease of use   | 5                   |    3     |         5        | 1                  | 4                  | 5                  |
+| Misc Features | 3                   |    4     |         5        | 1                  | 2                  | 4                  |
+| Set up        | 4                   |    4     |         5        | 1                  | 5                  | 4                  |
+|Total          | 43/50               |   44/50  |       41/50      |     14/50          |  43/50             | 45/50              |
 
 ## Privacy and limitations
 
